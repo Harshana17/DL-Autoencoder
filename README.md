@@ -31,9 +31,9 @@ Visualization and Analysis
 
 ## PROGRAM
 
-### Name:Rizwan B
+### Name: HARSHANA M V
 
-### Register Number:212224100051
+### Register Number:212224240053
 
 ```python
 # Autoencoder for Image Denoising using PyTorch
